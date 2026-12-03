@@ -1,60 +1,65 @@
-# Hi, I'm Mohamed Sohail H 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I'm+Mohamed+Sohail+H;AI+%26+ML+Engineering+Student;I+build+developer+tools" alt="Hi, I'm Mohamed Sohail H"/>
+</p>
 
-**AI & ML engineering student** at KIT, Coimbatore (B.E. CSE, 2024–2028).
-I build agentic developer tools, embedded systems platforms and local-first desktop apps.
+<p align="center">
+  AI & ML engineering student at KIT, Coimbatore (2024–2028).<br>
+  I build agentic developer tools, embedded systems platforms and local-first desktop apps.
+</p>
 
-[Email](mailto:kit28.24bam042@gmail.com) · [GitHub](https://github.com/MD-SOHAIL-AI)
+<p align="center">
+  <a href="mailto:kit28.24bam042@gmail.com">Email</a> ·
+  <a href="https://github.com/MD-SOHAIL-AI?tab=repositories">All repositories</a>
+</p>
 
-## 🚀 Featured projects
+---
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[ATLAS](https://github.com/MD-SOHAIL-AI/atlas-releases)** *(source private)* | Voice-controlled Windows assistant and agentic development environment: projects, coding agents, split terminals, diff review and approval gates | Tauri, Rust, React, TypeScript |
-| **[ForgeX](https://github.com/MD-SOHAIL-AI/promptforge)** | Desktop embedded-development workspace with an AI agent that inspects, edits, builds, repairs, flashes and monitors firmware | React, TypeScript, Python, FastAPI, PlatformIO |
-| **[Embedded Studio](https://github.com/MD-SOHAIL-AI/embedded-studio)** | Agentic embedded simulator: visual circuits, electrical checks, firmware generation and a virtual hardware runtime with 14 MCU profiles and 42 device types | Python, FastAPI, TypeScript, PlatformIO |
-| **[VoicePrompt](https://github.com/MD-SOHAIL-AI/voiceprompt)** | Local push-to-talk voice typing and daily focus tools for Windows | Python, faster-whisper |
+### Featured projects
 
-## 🧩 More projects
-
-| Project | What it does |
+| Project | About |
 |---|---|
-| [MedCare](https://github.com/MD-SOHAIL-AI/HEALTH_CARE_COPILOT) | Health copilot web app for the Altrix Labs challenge, with mock AI extraction (React, FastAPI, MySQL) |
-| [iVote](https://github.com/MD-SOHAIL-AI/ivote) | Face-recognition voting login system (Python, OpenCV, PyQt6) |
-| [AI/ML/DL Portal](https://github.com/MD-SOHAIL-AI/ai-ml-dl-portal) | 24-week learning portal with a project catalogue and Gemini chatbot (Streamlit) |
-| [ContestPulse](https://github.com/MD-SOHAIL-AI/core) | Coding contest hub (web) |
-| [NOVA IDE](https://github.com/MD-SOHAIL-AI/new-ai-roadmap) | AI/ML study web page |
-| [House Price Prediction](https://github.com/MD-SOHAIL-AI/house-price-prediction1) | EDA and linear regression mini project |
-| [YouTube Clone](https://github.com/MD-SOHAIL-AI/youtube-cpy) | Front-end practice build (HTML/CSS) |
+| [**ATLAS**](https://github.com/MD-SOHAIL-AI/atlas-releases) | Voice-controlled Windows assistant and agentic development environment (private source) |
+| [**ForgeX**](https://github.com/MD-SOHAIL-AI/promptforge) | AI agent workspace for building, repairing and flashing firmware |
+| [**Embedded Studio**](https://github.com/MD-SOHAIL-AI/embedded-studio) | Agentic embedded systems simulator with virtual hardware |
+| [**VoicePrompt**](https://github.com/MD-SOHAIL-AI/voiceprompt) | Local push-to-talk voice typing for Windows |
 
-## 🧠 Deep learning notebooks
+### Tech stack
 
-- [ANN on Make Moons](https://github.com/MD-SOHAIL-AI/ann-make-moons): small PyTorch network for two-class classification
-- [CNN for Cats vs Dogs](https://github.com/MD-SOHAIL-AI/cnn-cats-vs-dogs): three-layer convolutional classifier
-- [Transformer next-token prediction](https://github.com/MD-SOHAIL-AI/transformer-next-token): character-level causal self-attention
-- [TinyGPT](https://github.com/MD-SOHAIL-AI/TinyGPT) *(planning stage)*: a tiny language model from scratch
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,react,rust,tauri,fastapi,opencv,git" alt="Python, C++, C, Java, JavaScript, TypeScript, React, Rust, Tauri, FastAPI, OpenCV, Git"/>
+</p>
 
-## 💼 Experience
+### Experience
 
-**Artificial Intelligence Intern, Code Decode Labs** (virtual, May–Jun 2026)
-- Built four end-to-end projects across rule-based NLP, TF-IDF recommendation, KNN classification and computer vision
-- Implemented MobileNet SSD object detection with OpenCV DNN
+**AI Intern, Code Decode Labs** (virtual, May–Jun 2026): projects in NLP, recommendation, classification and computer vision.
 
-## 🛠️ Skills
+### Problem solving
 
-**Languages:** Python · C · C++ · Java · JavaScript · SQL · HTML/CSS
-**AI & data:** AI/ML · OpenCV · NumPy · Pandas
-**Foundations & tools:** DSA · OOP · Git · GitHub
+800+ problems solved · LeetCode 1630 (top 14.98%) · CodeChef 1346
 
-## 🏆 Competitive programming
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-- **800+ problems** solved across LeetCode and CodeChef
-- **LeetCode:** rating 1630, top 14.98%, 566 solved
-- **CodeChef:** rating 1346, 325 solved
+- [MedCare](https://github.com/MD-SOHAIL-AI/HEALTH_CARE_COPILOT): health copilot web app with mock AI extraction
+- [iVote](https://github.com/MD-SOHAIL-AI/ivote): face-recognition voting login system
+- [AI/ML/DL Portal](https://github.com/MD-SOHAIL-AI/ai-ml-dl-portal): 24-week learning portal
+- [ContestPulse](https://github.com/MD-SOHAIL-AI/core): coding contest hub
+- [NOVA IDE](https://github.com/MD-SOHAIL-AI/new-ai-roadmap): AI/ML study page
+- [House Price Prediction](https://github.com/MD-SOHAIL-AI/house-price-prediction1): EDA and linear regression
+- [YouTube Clone](https://github.com/MD-SOHAIL-AI/youtube-cpy): front-end practice
+- Deep learning: [ANN](https://github.com/MD-SOHAIL-AI/ann-make-moons) · [CNN](https://github.com/MD-SOHAIL-AI/cnn-cats-vs-dogs) · [Transformer](https://github.com/MD-SOHAIL-AI/transformer-next-token) · [TinyGPT (planning)](https://github.com/MD-SOHAIL-AI/TinyGPT)
 
-## 📜 Certifications
+</details>
+
+<details>
+<summary><b>Certifications</b></summary>
+<br>
 
 - Deep Learning and Reinforcement Learning (Coursera, 2025)
 - AI Intensive Course (Google, 2025)
 - Basic Image Classification with TensorFlow (Coursera, 2025)
 - Introduction to Cybersecurity (Cisco, 2025)
 - AI Virtual Internship (Code Decode Labs, 2026)
+
+</details>
