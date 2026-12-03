@@ -26,7 +26,7 @@
 ### Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,react,rust,tauri,fastapi,opencv,git" alt="Python, C++, C, Java, JavaScript, TypeScript, React, Rust, Tauri, FastAPI, OpenCV, Git"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,react,opencv,git" alt="Python, C++, C, Java, JavaScript, TypeScript, React, OpenCV, Git"/>
 </p>
 
 ### Experience
